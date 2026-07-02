@@ -21,7 +21,7 @@ setup(
         'google-auth-httplib2',
         'google-auth-oauthlib',
         'gunicorn>=20.0.4',
-        'transformers[torch]==2.7.0',  # TODO: Upgrade to version 3.
+        'transformers[torch]==5.3.0',  # TODO: Upgrade to version 3.
         'sqlalchemy>=1.3.16'
     ],
     extras_require={
